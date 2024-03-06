@@ -1,5 +1,3 @@
-# EO Processors for Sentinel Data
-
 ## Overview
 Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated to facilitating the search, download, preprocessing of Sentinel satellite data for various Earth observation applications. Designed to streamline workflows for researchers, developers, and hobbyists in remote sensing and geospatial analysis, our tools are now available as Docker images, making setup and execution even simpler.
 
