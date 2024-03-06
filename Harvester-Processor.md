@@ -1,6 +1,6 @@
 ## Overview
 
-The "Harvester Processor" module simplifies the often complex process of searching for Sentinel satellite metadata. Recognizing the varied area coverage, download times, archives, and other differences across data hubs, we have chosen to integrate with the Copernicus dataspace for data retrieval. This decision ensures users have access to a comprehensive and reliable source for Sentinel data. For more sophisticated searching, check the Umbrella Sentinel Access Point application (http://umbrella.beyond-eocenter.eu/)
+The "Harvester Processor" module simplifies the often complex process of searching for Sentinel satellite metadata. Recognizing the varied area coverage, download times, archives, and other differences across data hubs, we have chosen to integrate with the Copernicus dataspace for data retrieval. This decision ensures users have access to a comprehensive and reliable source for Sentinel data. For more sophisticated searching, check the [Umbrella Sentinel Access Point application](http://umbrella.beyond-eocenter.eu/)
 
 ## Key Features:
 
@@ -10,7 +10,7 @@ The "Harvester Processor" module simplifies the often complex process of searchi
 
 ## Prerequisites:
 
-- **Copernicus Registration:** Users must be registered with the Copernicus Open Access Hub to access and download the data. Registration is free and can be completed on the [Copernicus Open Access Hub website](https://scihub.copernicus.eu/).
+- **Copernicus Registration:** Users must be registered with the Copernicus Dataspace Eco System to access and download the data. Registration is free and can be completed on the [Copernicus Dataspace Eco System](https://dataspace.copernicus.eu/).
 
 ## Using the Harvester Processor:
 
