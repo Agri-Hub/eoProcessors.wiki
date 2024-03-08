@@ -21,20 +21,20 @@ Download the git repository and use the existing docker image:
 *Open your terminal.
 *Navigate to the directory where you want to clone the repository.
 *Run the following command:
-'''bash
+```bash
 git clone https://github.com/Agri-Hub/eoProcessors.git
-'''
+```
 This will create a directory named eoProcessors in your current directory, containing the repository's contents.
 
 ### Building from Source
 
 To build the Docker image from source, clone this repository and navigate to the directory containing the Dockerfile:
 
-'''bash
+```bash
 git clone https://github.com/Agri-Hub/eoProcessors/harvester_processor.git
 cd harvester_processor
 docker build -t harvester_processor .
-'''
+```
 
 ## Using the Harvester Processor
 
