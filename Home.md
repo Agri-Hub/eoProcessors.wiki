@@ -3,7 +3,7 @@ Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated t
 
 ## Processors
 - [NOA Harvester](https://github.com/Agri-Hub/eoProcessors/tree/main/noa-harvester)
-    Queries and Downloads data from various data source providers (Copernicus, Earthdata)
+    Queries and Downloads data from various data source providers (Copernicus, Earthdata).
 
 ## Table of Contents
 1. [Getting Started](#getting-started)
