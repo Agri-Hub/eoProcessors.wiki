@@ -1,6 +1,10 @@
 ## Overview
 Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated to facilitating the search, download, preprocessing of Sentinel satellite data for various Earth observation applications. Designed to streamline workflows for researchers, developers, and hobbyists in remote sensing and geospatial analysis, our tools are now available as Docker images, making setup and execution even simpler.
 
+## Processors
+- [NOA Harvester](https://github.com/Agri-Hub/eoProcessors/tree/main/noa-harvester)
+    Queries and Downloads data from various data source providers (Copernicus, Earthdata)
+
 ## Table of Contents
 1. [Getting Started](#getting-started)
 2. [Installation](#installation)
@@ -10,10 +14,12 @@ Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated t
 5. [Contact](#contact)
 
 ## Getting Started
-This section provides a brief introduction to the project and its goals, outlining the supported EO processors for data sources like Sentinel-1 and Sentinel-2.
+This section provides a brief introduction to the project and its goals.
 
 ## Installation
-
+In most cases, you can execute the processors either by a standalone cli script, or inside a container.
+In all cases, you should have Python >= 3.11 installed and execute the processors in a virtual environment.
+ 
 ### Using Docker
 We provide a Docker image for our EO processors to simplify installation and ensure consistency across different computing environments. Follow these steps to get started:
 
