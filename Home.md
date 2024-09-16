@@ -1,9 +1,15 @@
 ## Overview
-Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated to facilitating the search, download, preprocessing of Sentinel satellite data for various Earth observation applications. Designed to streamline workflows for researchers, developers, and hobbyists in remote sensing and geospatial analysis, our tools are now available as Docker images, making setup and execution even simpler.
+Welcome to the EO Processors for Sentinel Data wiki! This project is dedicated to facilitating the search, download, pre and post processing of satellite (Sentinel, MODIS etc) data for various Earth observation applications. Designed to streamline workflows for researchers, developers, and hobbyists in remote sensing and geospatial analysis, our tools are now available as Docker images, making setup and execution even simpler.
 
 ## Processors
 - [NOA Harvester](https://github.com/Agri-Hub/eoProcessors/tree/main/noa-harvester)
     Queries and Downloads data from various data source providers (Copernicus, Earthdata).
+- [NOA PreProcess](https://github.com/Agri-Hub/eoProcessors/tree/main/noa-preprocess)
+    Extracts Sentinel zip (SAFE files mostly) files, according to config file specifications (band, resolution)
+- [NOA PostProcess](https://github.com/Agri-Hub/eoProcessors/tree/main/noa-postprocess-aggregate)
+    - Performs aggregation functions on files located under same folder.
+    - Performs histogram matching on files located under same folder.
+    - Calculates difference vector on files under folder (currently performs monthly differences calculation)
 
 ## Table of Contents
 1. [Getting Started](#getting-started)
